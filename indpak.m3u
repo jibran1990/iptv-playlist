@@ -1,0 +1,76 @@
+#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
+
+############################
+# 🇮🇳 INDIA – NEWS
+############################
+#EXTINF:-1 group-title="India News",WION
+https://iptv-org.github.io/iptv/channels/in/WION.m3u8
+
+#EXTINF:-1 group-title="India News",NDTV 24x7
+https://iptv-org.github.io/iptv/channels/in/NDTV24x7.m3u8
+
+#EXTINF:-1 group-title="India News",India Today
+https://iptv-org.github.io/iptv/channels/in/IndiaToday.m3u8
+
+############################
+# 🇵🇰 PAKISTAN – NEWS
+############################
+#EXTINF:-1 group-title="Pakistan News",Geo News
+https://iptv-org.github.io/iptv/channels/pk/GeoNews.m3u8
+
+#EXTINF:-1 group-title="Pakistan News",ARY News
+https://iptv-org.github.io/iptv/channels/pk/ARYNews.m3u8
+
+############################
+# 🇵🇰 PAKISTAN – ENTERTAINMENT
+############################
+#EXTINF:-1 group-title="Pakistan Entertainment",Hum TV
+https://iptv-org.github.io/iptv/channels/pk/HumTV.m3u8
+
+#EXTINF:-1 group-title="Pakistan Entertainment",ARY Digital
+https://iptv-org.github.io/iptv/channels/pk/ARYDigital.m3u8
+
+#EXTINF:-1 group-title="Pakistan Entertainment",Geo Entertainment
+https://iptv-org.github.io/iptv/channels/pk/GeoEntertainment.m3u8
+
+#EXTINF:-1 group-title="Pakistan Entertainment",Hum Masala
+https://iptv-org.github.io/iptv/channels/pk/HumMasala.m3u8
+
+############################
+# 🎬 MOVIES (IN + PK)
+############################
+#EXTINF:-1 group-title="Movies",B4U Movies
+https://iptv-org.github.io/iptv/channels/in/B4UMovies.m3u8
+
+#EXTINF:-1 group-title="Movies",Zee Cinema
+https://iptv-org.github.io/iptv/channels/in/ZeeCinema.m3u8
+
+#EXTINF:-1 group-title="Movies",Filmazia
+https://iptv-org.github.io/iptv/channels/pk/Filmazia.m3u8
+
+############################
+# 🏏 SPORTS (FREE ONLY)
+############################
+#EXTINF:-1 group-title="Sports",DD Sports
+https://iptv-org.github.io/iptv/channels/in/DDSports.m3u8
+
+#EXTINF:-1 group-title="Sports",PTV Sports
+https://iptv-org.github.io/iptv/channels/pk/PTVSports.m3u8
+
+############################
+# 👶 KIDS
+############################
+#EXTINF:-1 group-title="Kids",Cartoon Network
+https://iptv-org.github.io/iptv/channels/in/CartoonNetwork.m3u8
+
+#EXTINF:-1 group-title="Kids",Nickelodeon
+https://iptv-org.github.io/iptv/channels/in/Nickelodeon.m3u8
+
+############################
+# 🎵 MUSIC
+############################
+#EXTINF:-1 group-title="Music",9XM
+https://iptv-org.github.io/iptv/channels/in/9XM.m3u8
+
+#EXTINF:-1 group-title="Music",B4U Music
+https://iptv-org.github.io/iptv/channels/in/B4UMusic.m3u8
